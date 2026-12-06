@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AVENOR — Quiet colour, worn loud</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Bricolage+Grotesque:wght@800&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><a class="brand" href="#top">Avenor</a>
+<nav><a href="#collections">Collections</a><a href="#shop">Shop</a><button id="bagBtn" class="bagBtn">Bag <span id="bagN">0</span></button></nav></header>
+
+<main id="top">
+<section class="rail" id="rail"><div class="rhead"><p class="season">Autumn Winter 2026</p><h1>The Autumn <em>Rail</em></h1></div>
+<div class="tw" id="tw" aria-label="Clothing rail, drag sideways"><div class="track" id="track"></div></div>
+<div class="rctl"><button id="rp" aria-label="Previous">&larr;</button><span>Drag the rail &middot; tap a piece to take it off</span><button id="rn" aria-label="Next">&rarr;</button></div></section>
+
+<section class="look" id="lookbook"><figure><img src="images/p11.jpg" alt="Model in a white tee and light jeans"><figcaption>Worn, not styled.</figcaption></figure>
+<div class="lt"><p class="season">Lookbook &mdash; 01</p><h2>Worn, <em>not styled.</em></h2><p>A plain white tee, light-wash jeans and white trainers. It is the outfit we keep reaching for, so it is the one we photographed.</p>
+<div class="shopLook"><button data-p="11"><img src="images/p11.jpg" alt=""><span>Everyday White Tee<small>EGP 520</small></span></button><button data-p="15"><img src="images/p15.jpg" alt=""><span>Light Wash Cargo Jeans<small>EGP 1250</small></span></button></div></div></section>
+
+<section class="story2" id="studio"><div class="st"><p class="season">The studio</p><h2>Cut once.<br><em>Worn for years.</em></h2><p>Every piece starts as a paper pattern and a bolt of cloth. We make small runs and fix what you wear, for as long as you wear it.</p></div><img src="images/p13.jpg" alt="Detail of a printed back"></section>
+
+<section class="strip" aria-label="Out in it"><p class="season" style="padding:0 clamp(20px,5vw,80px)">Out in it</p><h2 class="sh2">Clothes for <em>ordinary days.</em></h2>
+<div class="sr"><button data-p="7"><img src="images/p7.jpg" alt=""><span><i>01</i>A slow morning</span></button><button data-p="8"><img src="images/p8.jpg" alt=""><span><i>02</i>On the coast path</span></button><button data-p="9"><img src="images/p9.jpg" alt=""><span><i>03</i>After the rain</span></button><button data-p="12"><img src="images/p12.jpg" alt=""><span><i>04</i>In the courtyard</span></button><button data-p="14"><img src="images/p14.jpg" alt=""><span><i>05</i>One cloth, many days</span></button></div></section>
+
+<section class="coll" id="collections">
+ <a class="panel" data-cat="Men" href="#shop" style="--c:#3c4430"><span class="pt" data-s="images/p11.jpg"></span><h2>Men</h2><p>Outerwear, knits, tailoring</p></a>
+ <a class="panel" data-cat="Women" href="#shop" style="--c:#5a1f2b"><span class="pt" data-s="images/p4.jpg"></span><h2>Women</h2><p>Dresses, layers, essentials</p></a>
+ <a class="panel" data-cat="Kids" href="#shop" style="--c:#b9a68a"><span class="pt" data-s="images/p1.jpg"></span><h2>Kids</h2><p>Soft, strong, easy</p></a>
+</section>
+
+<section class="shop" id="shop">
+ <div class="shead"><h2>The edit</h2><div class="tabs" id="tabs" role="group" aria-label="Filter"></div></div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section class="promise"><div><h3>Free delivery</h3><p>On orders over EGP 1,500.</p></div><div><h3>Thirty-day returns</h3><p>Send it back if it doesn't fit.</p></div><div><h3>Made to last</h3><p>Heavy fabrics, double stitching.</p></div></section>
+</main>
+<section class="news"><h2>Hear when the <em>rail changes.</em></h2><p>One letter a season. New pieces, nothing else.</p><form id="nf" novalidate><input id="ne" type="email" placeholder="Email address" aria-label="Email address"><button class="cta" type="submit">Sign up</button></form><p class="note" id="nm" role="status"></p></section>
+<footer class="ft"><div><b>Shop</b><a href="#rail">Outerwear</a><a href="#shop">Tees</a><a href="#shop">Trousers</a></div><div><b>Studio</b><a href="#studio">About</a><a href="#lookbook">Lookbook</a></div><div><b>Help</b><a href="#shop">Shipping</a><a href="#shop">Returns</a></div><div><b>Visit</b>Giza, Egypt<br>Daily 11:00 &ndash; 19:00</div><p class="cp">&copy; 2026 AVENOR. Concept store, names and prices are placeholders.</p></footer>
+
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-live="polite"></aside>
+<div class="toast" id="toast"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script src="rail.js"></script>
+</body></html>

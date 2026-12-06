@@ -1,0 +1,27 @@
+// Each product has a real photo in images/. Prices are placeholders (EGP).
+window.PRODUCTS=[
+{id:101,name:"Beige Zip Hoodie",ar:"هودي سحاب بيج",cat:"Men",color:"#c9b48f",price:890,image:"images/n1.jpg",note:"Heavy fleece cotton, lined and warm.",sizes:["S", "M", "L", "XL", "XXL"]},
+{id:102,name:"Light Blue Denim Jacket",ar:"جاكيت جينز أزرق فاتح",cat:"Men",color:"#6f9ad0",price:1150,image:"images/n2.jpg",note:"Mid-weight cotton denim.",sizes:["M", "L", "XL", "XXL"]},
+{id:103,name:"Olive Cargo Pants",ar:"بنطلون كارجو زيتي",cat:"Men",color:"#5d6b3a",price:780,image:"images/n3.jpg",note:"Durable cotton twill.",sizes:["30", "32", "34", "36", "38"]},
+{id:104,name:"Charcoal Oversized Sweatshirt",ar:"سويت شيرت أوفر سايز رمادي فحمي",cat:"Men",color:"#4a4a4d",price:680,image:"images/n4.jpg",note:"Dense, comfortable cotton.",sizes:["S", "M", "L", "XL", "XXL"]},
+{id:105,name:"White Linen Shirt",ar:"قميص كتان أبيض بزراير",cat:"Men",color:"#d9d6cf",price:620,image:"images/n5.jpg",note:"Soft natural linen.",sizes:["S", "M", "L", "XL", "XXL"]},
+{id:106,name:"Dark Navy Wide-Leg Jeans",ar:"بنطلون جينز واسع كحلي داكن",cat:"Women",color:"#1f3560",price:850,image:"images/n6.jpg",note:"Soft denim in a wide-leg cut.",sizes:["26", "28", "30", "32", "34"]},
+{id:107,name:"Cream Knit Cardigan",ar:"كارديجان تريكو كريمي قصير",cat:"Women",color:"#e2cfa6",price:720,image:"images/n7.jpg",note:"Soft knit yarn, cropped fit.",sizes:["S", "M", "L", "XL"]},
+{id:108,name:"Oversized Black Tee",ar:"تيشيرت أوفر سايز أسود",cat:"Men",color:"#161616",price:450,image:"images/n8.jpg",note:"100% heavy single jersey cotton.",sizes:["S", "M", "L", "XL", "XXL"]},
+{id:1,name:"Textured Cotton Set",cat:"Kids",color:"#d9d4cc",price:480,image:"images/p1.jpg",note:"Soft waffle-textured tee and shorts, sold as a set."},
+{id:2,name:"Signature Black Tee",cat:"Men",color:"#1b1b1b",price:420,image:"images/p2.jpg",note:"Classic cotton tee with a hand-written signature print."},
+{id:3,name:"Burgundy Relaxed Blazer",cat:"Women",color:"#5a1f2b",price:1650,image:"images/p3.jpg",note:"Open-front blazer with roll-up sleeves and gold buttons."},
+{id:4,name:"Camel Trench Coat",cat:"Women",color:"#b9a68a",price:2300,image:"images/p4.jpg",note:"Double-breasted trench with a tie belt and storm flap."},
+{id:5,name:"Sky Hooded Shell",cat:"Men",color:"#8aa6c9",price:1850,image:"images/p5.jpg",note:"Lightweight zip jacket with a hood and zip pockets."},
+{id:6,name:"Striped Knit Top",cat:"Women",color:"#d8d2c4",price:540,image:"images/p6.jpg",note:"Fine knit with a button placket and navy stripes."},
+{id:7,name:"Mandala Oversized Tee",cat:"Men",color:"#7c7c84",price:620,image:"images/p7.jpg",note:"Heavy cotton with embroidered back artwork."},
+{id:8,name:"Skull Graphic Tee",cat:"Men",color:"#2a2a2e",price:460,image:"images/p8.jpg",note:"White tee with a bold front graphic."},
+{id:9,name:"Acid Wash Money Tee",cat:"Men",color:"#c79a3d",price:690,image:"images/p9.jpg",note:"Washed black oversized tee, printed front and back."},
+{id:10,name:"Calligraphy Hoodie",cat:"Men",color:"#111",price:980,image:"images/p10.jpg",note:"Black fleece hoodie with a small chest mark."},
+{id:11,name:"Everyday White Tee",cat:"Men",color:"#c9d6e6",price:520,image:"images/p11.jpg",note:"Relaxed fit, worn here with light-wash jeans."},
+{id:12,name:"Olive Mythology Tee",cat:"Men",color:"#7b7a6a",price:640,image:"images/p12.jpg",note:"Boxy olive tee with a large illustrated back print."},
+{id:13,name:"Porcelain Dragon Tee",cat:"Men",color:"#4a86c9",price:640,image:"images/p13.jpg",note:"White oversized tee with blue porcelain artwork."},
+{id:14,name:"Oat Graphic Tee",cat:"Men",color:"#d8c9ae",price:480,image:"images/p14.jpg",note:"Soft beige tee with a small centre print."},
+{id:15,name:"Light Wash Cargo Jeans",cat:"Men",color:"#6f95bf",price:1250,image:"images/p15.jpg",note:"Straight leg with large side cargo pockets."},
+{id:16,name:"Lightweight Puffer",cat:"Men",color:"#26241f",price:2400,image:"images/p16.jpg",note:"Hooded quilted jacket, packs down small."}];
+window.MOODS=[["Burgundy Blazer","#5a1f2b","images/p3.jpg"],["Camel Trench","#8a7556","images/p4.jpg"],["Sky Shell","#3d5578","images/p5.jpg"],["Black Puffer","#2b2a26","images/p16.jpg"]];
